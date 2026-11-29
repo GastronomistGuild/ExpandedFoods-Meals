@@ -5,6 +5,7 @@
 - New hallucinogenic mushrooms can be used in meals - DONE!!!
 - Labels added (thanks to Fuego Fish!) - DONE!!!
 - Hot and cold pasta now have extra optional pasta slots - DONE!!!
+- Extra roasted grain slots added to pliaf - DONE!!!
 
 ~1.0.0-dev.9
 - Chinese localization update (thanks to Aimli!)

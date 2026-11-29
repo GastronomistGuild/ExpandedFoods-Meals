@@ -29,6 +29,24 @@
           "portionSizeLitres": 0.5,
           "typeName": "stock"
         },
+        {
+          "code": "rice-extra1",
+          "validStacks": [
+            { "type": "item", "code": "expandedfoods:roastedgrain-*", "quantity": 2 }
+          ],
+          "minQuantity": 0,
+          "maxQuantity": 1,
+          "typeName": "rice"
+        },
+        {
+          "code": "rice-extra2",
+          "validStacks": [
+            { "type": "item", "code": "expandedfoods:roastedgrain-*", "quantity": 2 }
+          ],
+          "minQuantity": 0,
+          "maxQuantity": 1,
+          "typeName": "rice"
+        },
 		{
 			"code": "vegetable-base", 
 			"validStacks": [ 
