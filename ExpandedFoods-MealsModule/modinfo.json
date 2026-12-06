@@ -5,5 +5,5 @@
     "authors": ["l33tmaan"],
     "description": "BIG MEALS FOR BIG EATERS!!!",
     "version": "1.0.0-dev.10",
-    "dependencies": {"expandedfoods": "2.0.0-dev.10"}
+    "dependencies": {"expandedfoods": "2.0.0-dev.19"}
 }
