@@ -12,8 +12,8 @@
 			"code": "pasta-base", 
 			"validStacks": [ 
 				{ "type": "item", "code": "expandedfoods:pasta-cut",  "shapeElement": "bowl/pasta", "textureMapping": ["pasta", "pasta"] },
-                { "type": "item", "code": "expandedfoods:pasta-dried", "shapeElement": "bowl/noodles/*", "textureMapping": [ "noodles", "pasta" ] },
-                { "type": "item", "code": "expandedfoods:pasta-charred", "shapeElement": "bowl/noodles/*", "textureMapping": [ "noodles", "pasta" ] }
+                { "type": "item", "code": "expandedfoods:pasta-dried", "shapeElement": "bowl/pasta", "textureMapping": [ "pasta", "pasta" ] },
+                { "type": "item", "code": "expandedfoods:pasta-charred", "shapeElement": "bowl/pasta", "textureMapping": [ "pasta", "pasta" ] }
 			],
 			"minQuantity": 1,
 			"maxQuantity": 1,
@@ -36,8 +36,8 @@
           "code": "pasta-extra-1",
           "validStacks": [
             { "type": "item", "code": "expandedfoods:pasta-cut",  "shapeElement": "bowl/pasta", "textureMapping": ["pasta", "pasta"] },
-            { "type": "item", "code": "expandedfoods:pasta-dried", "shapeElement": "bowl/noodles/*", "textureMapping": [ "noodles", "pasta" ] },
-            { "type": "item", "code": "expandedfoods:pasta-charred", "shapeElement": "bowl/noodles/*", "textureMapping": [ "noodles", "pasta" ] }
+            { "type": "item", "code": "expandedfoods:pasta-dried", "shapeElement": "bowl/pasta", "textureMapping": [ "pasta", "pasta" ] },
+            { "type": "item", "code": "expandedfoods:pasta-charred", "shapeElement": "bowl/pasta", "textureMapping": [ "pasta", "pasta" ] }
           ],
           "minQuantity": 0,
           "maxQuantity": 1,
@@ -47,8 +47,8 @@
           "code": "pasta-extra-2",
           "validStacks": [
             { "type": "item", "code": "expandedfoods:pasta-cut",  "shapeElement": "bowl/pasta", "textureMapping": ["pasta", "pasta"] },
-            { "type": "item", "code": "expandedfoods:pasta-dried", "shapeElement": "bowl/noodles/*", "textureMapping": [ "noodles", "pasta" ] },
-            { "type": "item", "code": "expandedfoods:pasta-charred", "shapeElement": "bowl/noodles/*", "textureMapping": [ "noodles", "pasta" ] }
+            { "type": "item", "code": "expandedfoods:pasta-dried", "shapeElement": "bowl/pasta", "textureMapping": [ "pasta", "pasta" ] },
+            { "type": "item", "code": "expandedfoods:pasta-charred", "shapeElement": "bowl/pasta", "textureMapping": [ "pasta", "pasta" ] }
           ],
           "minQuantity": 0,
           "maxQuantity": 1,
