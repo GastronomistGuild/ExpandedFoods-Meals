@@ -81,7 +81,7 @@
 				{ "type": "item", "code": "expandedfoods:cookedchoppedvegetable-cattailroot-*",  "shapeElement": "bowl/vegetable 1/*", "textureMapping": ["vegetable", "group11"]},
 				{ "type": "item", "code": "expandedfoods:cookedchoppedvegetable-papyrusroot-*",  "shapeElement": "bowl/vegetable 1/*", "textureMapping": ["vegetable", "group11"]},
                 { "type": "item", "code": "expandedfoods:cookedchoppedvegetable-fennel-*",  "shapeElement": "bowl/vegetable 1/*", "textureMapping": ["vegetable", "group28"]},
-                { "type": "item", "code": "expandedfoods:cookedchoppedvegetable-pickledfennel-*",  "shapeElement": "bowl/vegetable 1/*", "textureMapping": ["vegetable", "group28"]},
+                { "type": "item", "code": "expandedfoods:cookedchoppedvegetable-pickledfennel-*",  "shapeElement": "bowl/vegetable 1/*", "textureMapping": ["vegetable", "group28"]}
 			],
 			"minQuantity": 0,
 			"maxQuantity": 1,
