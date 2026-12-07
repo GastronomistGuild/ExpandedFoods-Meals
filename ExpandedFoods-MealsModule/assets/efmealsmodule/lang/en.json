@@ -13,6 +13,7 @@
     
     "game:meal-ingredient-augratin-primary-generic-cheese": "cheese",
     "game:meal-ingredient-augratin-primary-generic-vegetable": "vegetable",
+    "game:meal-ingredient-augratin-primary-generic-mushroom": "mushroom",
     "game:meal-ingredient-augratin-primary-generic-meat": "meat",
 
     "game:meal-ingredient-augratin-primary-cheese-blue-1slice": "blue cheese",
@@ -229,14 +230,16 @@
     "game:meal-ingredient-augratin-secondary-pasta-charred": "noodles",
 
   //Compôte
-    "game:meal-normal-compote": "{0} compôte stewed in {1} {2}",
-    "game:meal-hearty-compote": "hearty {0} compôte stewed in {1} {2}",
-    "game:meal-hefty-compote": "hefty {0} compôte stewed in {1} {2}",
+    "game:meal-normal-compote": "{0} compôte stewed in {1}{2}{3}{4}",
+    "game:meal-hearty-compote": "hearty {0} compôte stewed in {1}{2}{3}{4}",
+    "game:meal-hefty-compote": "hefty {0} compôte stewed in {1}{2}{3}{4}",
   
     "game:mealrecipe-name-compote": "Compôte",
     "game:mealrecipe-name-compote-in-container": "compôte",
   
-    "game:meal-adds-compote-fresh": "with fresh {0}",
+    "game:meal-adds-compote-fresh": " with fresh {0}",
+    "game:meal-adds-compote-sweetened-with": ", sweetened with {0}",
+    "game:meal-adds-compote-dash": " and a dash of {0}",
   
     "game:meal-ingredient-compote-primary-generic-fruit": "fruit",
 
@@ -536,6 +539,8 @@
   
     "game:meal-ingredient-pastacold-primary-generic-vegetable": "vegetable",
     "game:meal-ingredient-pastacold-secondary-generic-vegetable": "vegetable",
+    "game:meal-ingredient-pastacold-primary-generic-mushroom": "mushroom",
+    "game:meal-ingredient-pastacold-secondary-generic-mushroom": "mushroom",
     "game:meal-ingredient-pastacold-primary-generic-meat": "meat",
     "game:meal-ingredient-pastacold-secondary-generic-meat": "meat",
     "game:meal-ingredient-pastacold-primary-generic-cheese": "cheese",
@@ -581,6 +586,8 @@
   
     "game:meal-ingredient-pastahot-primary-generic-vegetable": "vegetable",
     "game:meal-ingredient-pastahot-secondary-generic-vegetable": "vegetable",
+    "game:meal-ingredient-pastahot-primary-generic-mushroom": "mushroom",
+    "game:meal-ingredient-pastahot-secondary-generic-mushroom": "mushroom",
     "game:meal-ingredient-pastahot-primary-generic-meat": "meat",
     "game:meal-ingredient-pastahot-secondary-generic-meat": "meat",
     "game:meal-ingredient-pastahot-primary-generic-cheese": "cheese",
@@ -631,6 +638,8 @@
     "game:meal-ingredient-riceandbeans-primary-generic-grain": "grain",
     "game:meal-ingredient-riceandbeans-primary-generic-vegetable": "vegetable",
     "game:meal-ingredient-riceandbeans-secondary-generic-vegetable": "vegetable",
+    "game:meal-ingredient-riceandbeans-primary-generic-mushroom": "mushroom",
+    "game:meal-ingredient-riceandbeans-secondary-generic-mushroom": "mushroom",
     "game:meal-ingredient-riceandbeans-primary-generic-meat": "meat",
     "game:meal-ingredient-riceandbeans-secondary-generic-meat": "meat",
     "game:meal-ingredient-riceandbeans-primary-generic-cheese": "cheese",
@@ -668,6 +677,7 @@
     "game:meal-adds-meatysalad-topped-fresh-fried": ", topped with {0}, fresh {1}, and crispy {2}",
 
     "game:meal-ingredient-meatysalad-primary-generic-vegetable": "vegetable",
+    "game:meal-ingredient-meatysalad-primary-generic-mushroom": "mushroom",
     "game:meal-ingredient-meatysalad-insturmental-generic-meat": "meat",
     "game:meal-ingredient-meatysalad-insturmental-generic-cheese": "cheese",
     "game:meal-ingredient-meatysalad-insturmental-generic-nuts": "nuts",
