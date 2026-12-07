@@ -7,13 +7,14 @@
 - Extra roasted grain slots added to pliaf - DONE!!!
 - Cooked pasta can be used in au gratin - DONE!!!
 - Hot pasta noodle shape paths fixed - DONE!!!
-- Mushrooms & soybeans pushed out to their own ingredient slot in recipes
-- Recipe ingredient codes properly standardized
+- Recipe ingredient codes properly standardized - DONE!!!
 - Potent wine can be used in compote - DONE!!!
 - Meal language strings finalized for:
 -- Au gratin
 -- Compote
 - Dependency updated to EF Core -dev.19 - DONE!!!
+- Mushrooms & soybeans pushed out to their own ingredient slot in recipes - DONE!!!
+- Meal shapes updated with new ingredients
 
 ~1.0.0-dev.9
 - Chinese localization update (thanks to Aimli!)

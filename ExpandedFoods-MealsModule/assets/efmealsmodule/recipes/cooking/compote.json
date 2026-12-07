@@ -163,7 +163,7 @@
             "typeName": "fruit"
 		},
 		{
-			"code": "fruit-extra",
+			"code": "fruit-extra1",
 			"validStacks": [ 
 				{ "type": "item", "code": "game:fruit-*", "shapeElement": "bowl/fruit 2/*" },
                 { "type": "item", "code": "expandedfoods:dryfruit-beautyberry", "shapeElement": "bowl/fruit 2/*", "textureMapping": ["fruit", "fruit-beautyberry"] },
@@ -267,7 +267,7 @@
                 { "type": "item", "code": "expandedfoods:fruitsyrupportion-redcurrant", "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "redcurrantsyrup"] },
                 { "type": "item", "code": "expandedfoods:fruitsyrupportion-saguaro", "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "saguarosyrup"] },
                 { "type": "item", "code": "expandedfoods:fruitsyrupportion-strawberry", "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "strawberrysyrup"] },
-                { "type": "item", "code": "expandedfoods:fruitsyrupportion-whitecurrant", "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "whitecurrantsyrup"] },
+                { "type": "item", "code": "expandedfoods:fruitsyrupportion-whitecurrant", "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "whitecurrantsyrup"] }
 			],
 			"minQuantity": 0,
 			"maxQuantity": 1,
@@ -275,7 +275,7 @@
             "typeName": "topping"
 		},
         {
-          "code": "sweetener",
+          "code": "sweetener-extra",
           "validStacks": [
               { "type": "item", "code": "expandedfoods:gelatin-plain", "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "gelatinplain"] },
               { "type": "item", "code": "expandedfoods:gelatin-apple", "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "gelatinapple"] },
@@ -310,11 +310,10 @@
           ],
           "minQuantity": 0,
           "maxQuantity": 1,
-          "portionSizeLitres": 0.1,
           "typeName": "sweetener"
         },
         {
-          "code": "wine",
+          "code": "wine-extra",
           "validStacks": [
             { "type": "item", "code": "game:ciderportion-*" },
             { "type": "item", "code": "expandedfoods:strongwineportion-*" },
@@ -351,7 +350,7 @@
             "typeName": "nuts"
     	},
 		{
-			"code": "vegetable-base", 
+			"code": "herb-extra", 
 			"validStacks": [ 
 				{ "type": "item", "code": "game:herbbundle-*", "shapeElement": "bowl/herb/*", "textureMapping": ["vegetable", "group10"] }
 			],

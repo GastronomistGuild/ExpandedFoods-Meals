@@ -521,8 +521,6 @@
     "game:meal-ingredient-compote-secondary-potentspiritportion-rye": "vintage rye whiskey",
     "game:meal-ingredient-compote-secondary-potentspiritportion-spelt": "vintage spelt whiskey",
   
-  
-
   //Pasta (cold)
     "game:meal-normal-pastacold": "cold pasta {1}",
     "game:meal-normal-pastacold-with-main": "cold {0} pasta {1}",
@@ -591,6 +589,16 @@
     "game:meal-ingredient-pastahot-insturmental-generic-cookedegg": "eggs",
     "game:meal-ingredient-pastahot-insturmental-generic-topping": "topping",
     "game:meal-ingredient-pastahot-insturmental-generic-salt": "salt",
+
+    "game:meal-ingredient-hotpasta-primary-vegetable-cabbage": "cabbage",
+    "game:meal-ingredient-hotpasta-primary-vegetable-carrot": "carrot",
+    "game:meal-ingredient-hotpasta-primary-vegetable-onion": "onion",
+    "game:meal-ingredient-hotpasta-primary-vegetable-parsnip": "parsnip",
+    "game:meal-ingredient-hotpasta-primary-vegetable-turnip": "turnip",
+    "game:meal-ingredient-hotpasta-primary-vegetable-pumpkin": "pumpkin",
+    "game:meal-ingredient-hotpasta-primary-vegetable-cassava": "cassava",
+    "game:meal-ingredient-hotpasta-primary-vegetable-bellpepper": "bellpepper",
+    "game:meal-ingredient-hotpasta-primary-vegetable-fennel": "fennel",
   
     "game:meal-ingredient-pastahot-primary-egg-chicken-boiled": "boiled chicken egg",
     "game:meal-ingredient-pastahot-secondary-legume-peanut": "peanuts",
