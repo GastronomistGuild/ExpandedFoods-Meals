@@ -210,8 +210,8 @@
         {
             "code": "soy-extra1",
             "validStacks": [
-              { "type": "item", "code": "game:legume-soybean", "shapeElement": "bowl/soy 1/*", "textureMapping": ["soy", "group9"] },
-              { "type": "item", "code": "game:pickledlegume-soybean", "shapeElement": "bowl/soy 1/*", "textureMapping": ["soy", "group9"]  }
+                { "type": "item", "code": "game:legume-soybean", "shapeElement": "bowl/soy 1/*", "textureMapping": ["soy", "group9"] },
+                { "type": "item", "code": "game:pickledlegume-soybean", "shapeElement": "bowl/soy 1/*", "textureMapping": ["soy", "group9"]  }
             ],
             "minQuantity": 0,
             "maxQuantity": 1,
@@ -220,8 +220,8 @@
         {
             "code": "soy-extra2",
             "validStacks": [
-              { "type": "item", "code": "game:legume-soybean",  "shapeElement": "bowl/soy 2/*", "textureMapping": ["soy", "group9"]  },
-              { "type": "item", "code": "game:pickledlegume-soybean",  "shapeElement": "bowl/soy 2/*", "textureMapping": ["soy", "group9"]  }
+                { "type": "item", "code": "game:legume-soybean",  "shapeElement": "bowl/soy 2/*", "textureMapping": ["soy", "group9"]  },
+                { "type": "item", "code": "game:pickledlegume-soybean",  "shapeElement": "bowl/soy 2/*", "textureMapping": ["soy", "group9"]  }
             ],
             "minQuantity": 0,
             "maxQuantity": 1,
@@ -443,14 +443,14 @@
             "typeName": "nuts"
     	},
         {
-          "code": "pasta-extra",
-          "validStacks": [
-            { "type": "item", "code": "expandedfoods:pasta-dried", "shapeElement": "bowl/noodles/*", "textureMapping": [ "noodles", "pasta" ] },
-            { "type": "item", "code": "expandedfoods:pasta-charred", "shapeElement": "bowl/noodles/*", "textureMapping": [ "noodles", "pasta" ] }
-          ],
-          "minQuantity": 0,
-          "maxQuantity": 1,
-          "typeName": "pastaextra"
+            "code": "pasta-extra",
+            "validStacks": [
+                { "type": "item", "code": "expandedfoods:pasta-dried", "shapeElement": "bowl/noodles/*", "textureMapping": [ "noodles", "pasta" ] },
+                { "type": "item", "code": "expandedfoods:pasta-charred", "shapeElement": "bowl/noodles/*", "textureMapping": [ "noodles", "pasta" ] }
+            ],
+            "minQuantity": 0,
+            "maxQuantity": 1,
+            "typeName": "pastaextra"
         },
 		{
 			"code": "salt", 
