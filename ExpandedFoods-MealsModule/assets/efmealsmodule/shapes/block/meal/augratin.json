@@ -13,8 +13,6 @@
 		"soy": [16,16]
 	},
 	"textures": {
-		"vegetable": "ome/l33tmaan/GAMES/PC/vintagestory/assets/survival/textures/block/food/meal/vegetable",
-		"soy": "ome/l33tmaan/GAMES/PC/vintagestory/assets/survival/textures/block/food/meal/soy"
 	},
 	"elements": [
 		{
