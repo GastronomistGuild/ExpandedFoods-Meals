@@ -14,7 +14,7 @@
 -- Compote
 - Dependency updated to EF Core -dev.19 - DONE!!!
 - Mushrooms & soybeans pushed out to their own ingredient slot in recipes - DONE!!!
-- Meal shapes updated with new ingredients
+- Meal shapes (au gratin/pastas/pilaf/salad) updated with mushroom/soybean elements - DONE!!!
 
 ~1.0.0-dev.9
 - Chinese localization update (thanks to Aimli!)
