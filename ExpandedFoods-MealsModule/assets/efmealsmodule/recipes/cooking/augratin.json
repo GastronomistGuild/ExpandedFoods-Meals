@@ -152,7 +152,7 @@
             ],
             "minQuantity": 0,
             "maxQuantity": 1,
-            "typeName": "vegetable"
+            "typeName": "mushroom"
         },
         {
             "code": "mushroom-extra2",
