@@ -1,7 +1,7 @@
 ﻿[
   {
         "op": "addeach",
-        "path": "/ingredients/4/validStacks/-",
+        "path": "/ingredients/10/validStacks/-",
         "value": [
             { "type": "item", "code": "moreanimals:egg-*-boiled", "shapeElement": "bowl/egg/*", "texturemapping": [ "egg", "group6" ] },
             { "type": "item", "code": "moreanimals:egg-*-pickled", "shapeElement": "bowl/egg/*", "texturemapping": [ "egg", "group6" ] }
@@ -12,10 +12,10 @@
   },
   {
     "op": "addeach",
-    "path": "/ingredients/5/validStacks/-",
+    "path": "/ingredients/11/validStacks/-",
     "value": [
-      { "type": "item", "code": "moreanimals:egg-*-boiled", "shapeElement": "bowl/egg/*", "texturemapping": [ "egg", "group6" ] },
-      { "type": "item", "code": "moreanimals:egg-*-pickled", "shapeElement": "bowl/egg/*", "texturemapping": [ "egg", "group6" ] }
+      { "type": "item", "code": "moreanimals:egg-*-boiled", "shapeElement": "bowl/egg2/*", "texturemapping": [ "egg", "group6" ] },
+      { "type": "item", "code": "moreanimals:egg-*-pickled", "shapeElement": "bowl/egg2/*", "texturemapping": [ "egg", "group6" ] }
     ],
     "file": "efmealsmodule:recipes/cooking/riceandbeans.json",
     "side": "server",

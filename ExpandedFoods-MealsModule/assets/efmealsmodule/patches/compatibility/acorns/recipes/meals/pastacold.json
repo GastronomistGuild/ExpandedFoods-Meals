@@ -8,8 +8,24 @@
     "dependsOn": [{ "modid": "acorns" } ]
   },
   {
+    "op": "addmerge",
+    "path": "/ingredients/1/validStacks/-",
+    "value": { "type": "item", "code": "expandedfoods:acornpasta-cooked",  "shapeElement": "bowl/pasta", "textureMapping": ["pasta", "pasta"] },
+    "file": "recipes/mixing/pastacold.json",
+    "side": "server",
+    "dependsOn": [{ "modid": "acorns" } ]
+  },
+  {
+    "op": "addmerge",
+    "path": "/ingredients/2/validStacks/-",
+    "value": { "type": "item", "code": "expandedfoods:acornpasta-cooked",  "shapeElement": "bowl/pasta", "textureMapping": ["pasta", "pasta"] },
+    "file": "recipes/mixing/pastacold.json",
+    "side": "server",
+    "dependsOn": [{ "modid": "acorns" } ]
+  },
+  {
     "op": "addeach",
-    "path": "/ingredients/4/validStacks/-",
+    "path": "/ingredients/15/validStacks/-",
     "value": [
       { "type": "item", "code": "expandedfoods:acornbreadedmeatnugget-bushmeat-syruppartbaked",  "shapeElement": "bowl/red meat/*", "textureMapping": ["meat", "breading-acorn-syrup"]  }, 
       { "type": "item", "code": "expandedfoods:acornbreadedmeatnugget-poultry-syruppartbaked",  "shapeElement": "bowl/poultry/*", "textureMapping": ["meat", "breading-acorn-syrup"]  }, 
@@ -34,22 +50,13 @@
       { "type": "item", "code": "expandedfoods:acornbreadedfishnugget-syrupcharred",  "shapeElement": "bowl/fish/*", "textureMapping": ["normal", "breading-acorn-syrup"]  }, 
       { "type": "item", "code": "expandedfoods:acornbreadedfishnugget-partbaked",  "shapeElement": "bowl/fish/*", "textureMapping": ["normal", "breading-acorn-partbaked"]  }, 
       { "type": "item", "code": "expandedfoods:acornbreadedfishnugget-tender",  "shapeElement": "bowl/fish/*", "textureMapping": ["normal", "breading-acorn"]  }, 
-      { "type": "item", "code": "expandedfoods:acornbreadedfishnugget-charred",  "shapeElement": "bowl/fish/*", "textureMapping": ["normal", "breading-acorn-charred"]  }
-    ],
-    "file": "recipes/mixing/pastacold.json",
-    "side": "server",
-    "dependsOn": [{ "modid": "acorns" } ]
-  },
-  {
-    "op": "addeach",
-    "path": "/ingredients/8/validStacks/-",
-    "value": [
-      { "type": "item", "code": "expandedfoods:acornbreadedball-partbaked", "shapeElement": "bowl/meatnugget 1/*", "textureMapping": ["meatnugget", "breading-acorn-partbaked"] }, 
-      { "type": "item", "code": "expandedfoods:acornbreadedball-cooked", "shapeElement": "bowl/meatnugget 1/*", "textureMapping": ["meatnugget", "breading-acorn"] }, 
-      { "type": "item", "code": "expandedfoods:acornbreadedball-charred", "shapeElement": "bowl/meatnugget 1/*", "textureMapping": ["meatnugget", "breading-acorn-charred"] }, 
-      { "type": "item", "code": "expandedfoods:acornbreadedball-syruppartbaked", "shapeElement": "bowl/meatnugget 1/*", "textureMapping": ["meatnugget", "breading-acorn-syrup"] }, 
-      { "type": "item", "code": "expandedfoods:acornbreadedball-syrup", "shapeElement": "bowl/meatnugget 1/*", "textureMapping": ["meatnugget", "breading-acorn-syrup"] }, 
-      { "type": "item", "code": "expandedfoods:acornbreadedball-syrupcharred", "shapeElement": "bowl/meatnugget 1/*", "textureMapping": ["meatnugget", "breading-acorn-syrup"] } 
+      { "type": "item", "code": "expandedfoods:acornbreadedfishnugget-charred",  "shapeElement": "bowl/fish/*", "textureMapping": ["normal", "breading-acorn-charred"]  },
+      { "type": "item", "code": "expandedfoods:acornbreadedball-partbaked", "shapeElement": "bowl/meatnugget 1/*", "textureMapping": ["meatnugget", "breading-acorn-partbaked"] },
+      { "type": "item", "code": "expandedfoods:acornbreadedball-cooked", "shapeElement": "bowl/meatnugget 1/*", "textureMapping": ["meatnugget", "breading-acorn"] },
+      { "type": "item", "code": "expandedfoods:acornbreadedball-charred", "shapeElement": "bowl/meatnugget 1/*", "textureMapping": ["meatnugget", "breading-acorn-charred"] },
+      { "type": "item", "code": "expandedfoods:acornbreadedball-syruppartbaked", "shapeElement": "bowl/meatnugget 1/*", "textureMapping": ["meatnugget", "breading-acorn-syrup"] },
+      { "type": "item", "code": "expandedfoods:acornbreadedball-syrup", "shapeElement": "bowl/meatnugget 1/*", "textureMapping": ["meatnugget", "breading-acorn-syrup"] },
+      { "type": "item", "code": "expandedfoods:acornbreadedball-syrupcharred", "shapeElement": "bowl/meatnugget 1/*", "textureMapping": ["meatnugget", "breading-acorn-syrup"] }
     ],
     "file": "recipes/mixing/pastacold.json",
     "side": "server",
@@ -57,7 +64,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/10/validStacks/-",
+    "path": "/ingredients/17/validStacks/-",
     "value": { "type": "item", "code": "expandedfoods:acornportion",  "shapeElement": "bowl/nuts 1/*", "textureMapping": ["acorns", "acorns"]}, 
     "file": "recipes/mixing/pastacold.json",
     "side": "server",
@@ -65,7 +72,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/11/validStacks/-",
+    "path": "/ingredients/18/validStacks/-",
     "value": { "type": "item", "code": "expandedfoods:acornportion",  "shapeElement": "bowl/nuts 2/*", "textureMapping": ["acorns", "acorns"]},
     "file": "recipes/mixing/pastacold.json",
     "side": "server",

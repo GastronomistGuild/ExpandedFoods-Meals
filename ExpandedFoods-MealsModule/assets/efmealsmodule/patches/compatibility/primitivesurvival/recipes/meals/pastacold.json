@@ -1,7 +1,7 @@
 ﻿[
   {
     "op": "addeach",
-    "path": "/ingredients/5/validStacks/-",
+    "path": "/ingredients/11/validStacks/-",
     "value": [
         { "type": "item", "code": "expandedfoods:sausagecrab-normal-partbaked", "shapeElement": "bowl/meatnugget 1/*", "textureMapping": [ "meatnugget", "crabmeat" ] },
         { "type": "item", "code": "expandedfoods:sausagecrab-normal-driedpartbaked", "shapeElement": "bowl/meatnugget 1/*", "textureMapping": [ "meatnugget", "crabmeat" ] },
@@ -56,7 +56,7 @@
   },
   {
     "op": "addeach",
-    "path": "/ingredients/6/validStacks/-",
+    "path": "/ingredients/12/validStacks/-",
     "value": [
         { "type": "item", "code": "expandedfoods:sausagecrab-normal-partbaked", "shapeElement": "bowl/meatnugget 2/*", "textureMapping": [ "meatnugget", "crabmeat" ] },
         { "type": "item", "code": "expandedfoods:sausagecrab-normal-driedpartbaked", "shapeElement": "bowl/meatnugget 2/*", "textureMapping": [ "meatnugget", "crabmeat" ] },

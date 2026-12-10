@@ -259,7 +259,7 @@
             "typeName": "cookedegg"
 		},
         {
-            "code": "egg-extra-2",
+            "code": "egg-extra2",
             "validStacks": [
                 { "type": "item", "code": "game:egg-chicken-boiled",  "shapeElement": "bowl/egg2/*" },
                 { "type": "item", "code": "game:egg-chicken-pickled",  "shapeElement": "bowl/egg2/*" }

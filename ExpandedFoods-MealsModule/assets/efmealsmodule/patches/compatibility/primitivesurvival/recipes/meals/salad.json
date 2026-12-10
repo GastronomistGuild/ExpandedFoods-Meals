@@ -1,7 +1,7 @@
 ﻿[
   {
     "op": "addeach",
-    "path": "/ingredients/6/validStacks/-",
+    "path": "/ingredients/10/validStacks/-",
     "value": [
       {
         "type": "item",

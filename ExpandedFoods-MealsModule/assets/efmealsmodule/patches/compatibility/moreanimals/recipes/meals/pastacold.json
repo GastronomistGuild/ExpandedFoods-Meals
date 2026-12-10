@@ -1,7 +1,7 @@
 ﻿[
   {
     "op": "addmerge",
-    "path": "/ingredients/3/validStacks/-",
+    "path": "/ingredients/9/validStacks/-",
     "value": { "type": "item", "code": "moreanimals:egg-*-boiled", "shapeElement": "bowl/egg/*", "texturemapping": [ "egg", "group6" ] },
     "file": "recipes/mixing/pastacold.json",
     "side": "server",
@@ -9,7 +9,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/3/validStacks/-",
+    "path": "/ingredients/9/validStacks/-",
     "value": { "type": "item", "code": "moreanimals:egg-*-pickled", "shapeElement": "bowl/egg/*", "texturemapping": [ "egg", "group6" ]
     },
     "file": "recipes/mixing/pastacold.json",
@@ -18,16 +18,16 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/4/validStacks/-",
-    "value": { "type": "item", "code": "moreanimals:egg-*-boiled", "shapeElement": "bowl/egg/*", "texturemapping": [ "egg", "group6" ] },
+    "path": "/ingredients/10/validStacks/-",
+    "value": { "type": "item", "code": "moreanimals:egg-*-boiled", "shapeElement": "bowl/egg2/*", "texturemapping": [ "egg", "group6" ] },
     "file": "recipes/mixing/pastacold.json",
     "side": "server",
     "dependsOn": [{ "modid": "moreanimals" }]
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/4/validStacks/-",
-    "value": { "type": "item", "code": "moreanimals:egg-*-pickled", "shapeElement": "bowl/egg/*", "texturemapping": [ "egg", "group6" ]
+    "path": "/ingredients/10/validStacks/-",
+    "value": { "type": "item", "code": "moreanimals:egg-*-pickled", "shapeElement": "bowl/egg2/*", "texturemapping": [ "egg", "group6" ]
     },
     "file": "recipes/mixing/pastacold.json",
     "side": "server",

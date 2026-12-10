@@ -1,7 +1,7 @@
 ﻿[
   {
     "op": "add",
-    "path": "/ingredients/4/validStacks/-",
+    "path": "/ingredients/8/validStacks/-",
     "value": { "type": "item", "code": "moreanimals:egg-*-boiled", "shapeElement": "bowl/egg/*", "texturemapping": [ "egg", "group6" ] },
     "file": "recipes/mixing/salad.json",
     "side": "server",
@@ -9,7 +9,7 @@
   },
   {
     "op": "add",
-    "path": "/ingredients/4/validStacks/-",
+    "path": "/ingredients/8/validStacks/-",
     "value": { "type": "item", "code": "moreanimals:egg-*-pickled", "shapeElement": "bowl/egg/*", "texturemapping": [ "egg", "group6" ] },
     "file": "recipes/mixing/salad.json",
     "side": "server",
@@ -17,7 +17,7 @@
   },
   {
     "op": "add",
-    "path": "/ingredients/5/validStacks/-",
+    "path": "/ingredients/9/validStacks/-",
     "value": { "type": "item", "code": "moreanimals:egg-*-boiled", "shapeElement": "bowl/egg2/*", "texturemapping": [ "egg", "group6" ] },
     "file": "recipes/mixing/salad.json",
     "side": "server",
@@ -25,7 +25,7 @@
   },
   {
     "op": "add",
-    "path": "/ingredients/5/validStacks/-",
+    "path": "/ingredients/9/validStacks/-",
     "value": { "type": "item", "code": "moreanimals:egg-*-pickled", "shapeElement": "bowl/egg2/*", "texturemapping": [ "egg", "group6" ] },
     "file": "recipes/mixing/salad.json",
     "side": "server",

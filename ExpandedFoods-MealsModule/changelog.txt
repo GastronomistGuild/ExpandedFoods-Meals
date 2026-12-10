@@ -13,7 +13,7 @@
 - Dependency updated to EF Core -dev.19 - DONE!!!
 - Mushrooms & soybeans pushed out to their own ingredient slot in recipes - DONE!!!
 - Meal shapes (au gratin/pastas/pilaf/salad) updated with mushroom/soybean elements - DONE!!!
-- Compatibility patches updated to reflect new ingredient slots
+- Compatibility patches updated to reflect new ingredient slots - DONE!!!
 - Meals given their own handbook tab
 
 ~1.0.0-dev.9

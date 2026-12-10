@@ -1,7 +1,7 @@
 ﻿[
   {
     "op": "addmerge",
-    "path": "/ingredients/11/validStacks/-",
+    "path": "/ingredients/15/validStacks/-",
     "value": { "type": "item", "code": "expandedfoods:acornportion",  "shapeElement": "bowl/nuts 1/*", "textureMapping": ["acorns", "acorns"]},
     "file": "efmealsmodule:recipes/cooking/augratin.json",
     "side": "server",
@@ -9,7 +9,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/12/validStacks/-",
+    "path": "/ingredients/16/validStacks/-",
     "value": { "type": "item", "code": "expandedfoods:acornportion",  "shapeElement": "bowl/nuts 2/*", "textureMapping": ["acorns", "acorns"]},
     "file": "efmealsmodule:recipes/cooking/augratin.json",
     "side": "server",

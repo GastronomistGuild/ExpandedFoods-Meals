@@ -1,7 +1,7 @@
 ﻿[
   {
     "op": "addeach",
-    "path": "/ingredients/5/validStacks/-",
+    "path": "/ingredients/9/validStacks/-",
     "value": [
       { "type": "item", "code": "expandedfoods:crabnugget-raw",  "shapeElement": "bowl/meatnugget 1/*", "textureMapping": ["meatnugget", "crabmeat"] }, 
       { "type": "item", "code": "expandedfoods:snakenugget-raw",  "shapeElement": "bowl/meatnugget 1/*", "textureMapping": ["meatnugget", "snakemeat"] }, 
@@ -36,7 +36,7 @@
   },
   {
     "op": "addeach",
-    "path": "/ingredients/6/validStacks/-",
+    "path": "/ingredients/10/validStacks/-",
     "value": [
       { "type": "item", "code": "expandedfoods:crabnugget-raw",  "shapeElement": "bowl/meatnugget 2/*", "textureMapping": ["meatnugget", "crabmeat"] }, 
       { "type": "item", "code": "expandedfoods:snakenugget-raw",  "shapeElement": "bowl/meatnugget 2/*", "textureMapping": ["meatnugget", "snakemeat"] },

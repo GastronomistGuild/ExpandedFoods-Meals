@@ -1,7 +1,7 @@
 ﻿[
     {
         "op": "addeach",
-        "path": "/ingredients/5/validStacks/-",
+        "path": "/ingredients/12/validStacks/-",
         "value": [
           { "type": "item", "code": "ancienttools:saltedmeat-redmeat-raw", "shapeElement": "bowl/red meat/*", "texturemapping": [ "meat", "group2" ] },
           { "type": "item", "code": "ancienttools:saltedmeat-bushmeat-raw", "shapeElement": "bowl/red meat/*", "texturemapping": [ "meat", "group7" ] },
@@ -20,7 +20,7 @@
     },
     {
         "op": "addeach",
-        "path": "/ingredients/6/validStacks/-",
+        "path": "/ingredients/13/validStacks/-",
         "value": [
           { "type": "item", "code": "ancienttools:saltedmeat-redmeat-raw", "shapeElement": "bowl/red meat 2/*", "texturemapping": [ "meat", "group2" ] },
           { "type": "item", "code": "ancienttools:saltedmeat-bushmeat-raw", "shapeElement": "bowl/red meat 2/*", "texturemapping": [ "meat", "group7" ] },

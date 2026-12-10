@@ -1,26 +1,7 @@
 ﻿[
   {
     "op": "addeach",
-    "path": "/ingredients/1/validStacks/-",
-    "value": [
-        {
-            "type": "item",
-            "code": "expandedfoods:crabnugget-raw",
-            "shapeElement": "bowl/null/*"
-        },
-        {
-            "type": "item",
-            "code": "expandedfoods:snakenugget-raw",
-            "shapeElement": "bowl/null/*"
-        }
-    ],
-    "file": "recipes/cooking/riceandbeans.json",
-    "side": "server",
-    "dependsOn": [{ "modid": "primitivesurvival" }]
-  },
-  {
-    "op": "addeach",
-    "path": "/ingredients/5/validStacks/-",
+    "path": "/ingredients/12/validStacks/-",
     "value": [
         {
             "type": "item",
@@ -185,7 +166,7 @@
   },
   {
     "op": "addeach",
-    "path": "/ingredients/6/validStacks/-",
+    "path": "/ingredients/13/validStacks/-",
     "value": [
         {
             "type": "item",
