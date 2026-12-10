@@ -1,6 +1,6 @@
 {
 	"editor": {
-		"collapsedPaths": "Root/bowl/nuts 1,Root/bowl/poultry,Root/bowl/mushroom 2,Root/bowl/mushroom 1,Root/bowl/egg2,Root/bowl/daisy,Root/bowl/egg,Root/bowl/fruit 2,Root/bowl/fruit 1,Root/bowl/cheese2,Root/bowl/cheese1,Root/bowl/vegetable 4,Root/bowl/vegetable 2,Root/bowl/vegetable 1,Root/bowl/fish,Root/bowl/meatnugget 1,Root/bowl/soy 1,Root/bowl/red meat",
+		"collapsedPaths": "Root/bowl/nuts 1,Root/bowl/poultry,Root/bowl/egg2,Root/bowl/daisy,Root/bowl/egg,Root/bowl/fruit 2,Root/bowl/cheese2,Root/bowl/fruit 1,Root/bowl/cheese1,Root/bowl/vegetable 4,Root/bowl/vegetable 3,Root/bowl/vegetable 2,Root/bowl/vegetable 1,Root/bowl/nuts 2,Root/bowl/fish,Root/bowl/meatnugget 1,Root/bowl/soy 1,Root/bowl/red meat",
 		"allAngles": false,
 		"entityTextureMode": false
 	},
@@ -89,9 +89,9 @@
 						},
 						{
 							"name": "voxel71",
-							"from": [ 2.6, 0.3, 2.6 ],
-							"to": [ 3.1, 0.8, 3.1 ],
-							"rotationOrigin": [ 0.5, 0.0, 1.5 ],
+							"from": [ 2.575, 0.3, 2.575 ],
+							"to": [ 3.075, 0.8, 3.075 ],
+							"rotationOrigin": [ 0.575, 0.0, 1.475 ],
 							"faces": {
 								"north": { "texture": "#vegetable", "uv": [ 10.5, 3.5, 11.0, 4.0 ] },
 								"east": { "texture": "#vegetable", "uv": [ 11.5, 6.0, 12.0, 6.5 ] },
@@ -115,9 +115,9 @@
 						},
 						{
 							"name": "Cube1",
-							"from": [ 0.1, 0.3, 0.5 ],
-							"to": [ 0.5, 0.8, 1.5 ],
-							"rotationOrigin": [ 0.1, 0.3, 0.5 ],
+							"from": [ 0.1, 0.3, 0.475 ],
+							"to": [ 0.5, 0.8, 1.475 ],
+							"rotationOrigin": [ 0.1, 0.3, 0.475 ],
 							"faces": {
 								"north": { "texture": "#vegetable", "uv": [ 0.0, 0.0, 0.5, 0.5 ] },
 								"east": { "texture": "#vegetable", "uv": [ 0.0, 0.0, 1.0, 0.5 ] },
@@ -157,9 +157,9 @@
 						},
 						{
 							"name": "Cube32",
-							"from": [ 2.5, 0.3, 0.1 ],
-							"to": [ 3.5, 0.8, 0.5 ],
-							"rotationOrigin": [ 2.5, 0.3, 0.1 ],
+							"from": [ 2.55, 0.3, 0.1 ],
+							"to": [ 3.55, 0.8, 0.5 ],
+							"rotationOrigin": [ 2.55, 0.3, 0.1 ],
 							"faces": {
 								"north": { "texture": "#vegetable", "uv": [ 0.0, 0.0, 1.0, 0.5 ] },
 								"east": { "texture": "#vegetable", "uv": [ 0.0, 0.0, 0.5, 0.5 ] },
@@ -171,9 +171,9 @@
 						},
 						{
 							"name": "Cube33",
-							"from": [ 1.5, 0.3, 2.5 ],
-							"to": [ 2.0, 0.8, 3.0 ],
-							"rotationOrigin": [ 1.5, 0.3, 2.5 ],
+							"from": [ 1.5, 0.3, 2.55 ],
+							"to": [ 2.0, 0.8, 3.05 ],
+							"rotationOrigin": [ 1.5, 0.3, 2.55 ],
 							"faces": {
 								"north": { "texture": "#vegetable", "uv": [ 0.0, 0.0, 0.5, 0.5 ] },
 								"east": { "texture": "#vegetable", "uv": [ 0.0, 0.0, 0.5, 0.5 ] },
@@ -241,9 +241,9 @@
 						},
 						{
 							"name": "Cube38",
-							"from": [ 2.5, 0.3, 0.5 ],
-							"to": [ 3.5, 0.7, 1.0 ],
-							"rotationOrigin": [ 2.5, 0.3, 0.5 ],
+							"from": [ 2.5, 0.275, 0.475 ],
+							"to": [ 3.5, 0.675, 0.975 ],
+							"rotationOrigin": [ 2.5, 0.275, 0.475 ],
 							"faces": {
 								"north": { "texture": "#vegetable", "uv": [ 0.0, 0.0, 1.0, 0.5 ] },
 								"east": { "texture": "#vegetable", "uv": [ 0.0, 0.0, 0.5, 0.5 ] },
@@ -353,9 +353,9 @@
 						},
 						{
 							"name": "Cube46",
-							"from": [ 2.5, 0.3, 2.0 ],
-							"to": [ 3.1, 0.7, 2.6 ],
-							"rotationOrigin": [ 2.5, 0.3, 2.0 ],
+							"from": [ 2.5, 0.275, 2.0 ],
+							"to": [ 3.1, 0.675, 2.6 ],
+							"rotationOrigin": [ 2.5, 0.275, 2.0 ],
 							"faces": {
 								"north": { "texture": "#vegetable", "uv": [ 0.0, 0.0, 0.5, 0.5 ] },
 								"east": { "texture": "#vegetable", "uv": [ 0.0, 0.0, 0.5, 0.5 ] },
@@ -542,6 +542,7 @@
 					"name": "vegetable 3",
 					"from": [ -0.5, 2.8, -1.0 ],
 					"to": [ 3.5, 3.3, 3.0 ],
+					"renderInEditor": false,
 					"faces": {
 					},
 					"children": [
@@ -599,9 +600,9 @@
 						},
 						{
 							"name": "voxel25",
-							"from": [ 1.0, -0.4, 2.5 ],
-							"to": [ 1.5, 0.1, 3.0 ],
-							"rotationOrigin": [ 0.5, 0.0, 1.5 ],
+							"from": [ 0.95, -0.4, 2.5 ],
+							"to": [ 1.45, 0.1, 3.0 ],
+							"rotationOrigin": [ 0.45, 0.0, 1.5 ],
 							"faces": {
 								"north": { "texture": "#vegetable", "uv": [ 10.5, 3.5, 11.0, 4.0 ] },
 								"east": { "texture": "#vegetable", "uv": [ 11.5, 6.0, 12.0, 6.5 ] },
@@ -629,6 +630,7 @@
 					"name": "vegetable 4",
 					"from": [ -0.5, 2.8, -1.0 ],
 					"to": [ 3.5, 3.3, 3.0 ],
+					"renderInEditor": false,
 					"faces": {
 					},
 					"children": [
@@ -739,6 +741,7 @@
 					"name": "fruit 1",
 					"from": [ 0.0, -0.2, 0.0 ],
 					"to": [ 0.0, -0.2, 0.0 ],
+					"renderInEditor": false,
 					"rotationOrigin": [ 1.5, 0.0, 1.5 ],
 					"faces": {
 					},
@@ -810,9 +813,9 @@
 						},
 						{
 							"name": "fruit 20",
-							"from": [ 1.5, 2.3, 1.5 ],
-							"to": [ 2.5, 2.75, 2.5 ],
-							"rotationOrigin": [ 0.0, 2.9, 0.0 ],
+							"from": [ 1.5, 2.3, 1.45 ],
+							"to": [ 2.5, 2.75, 2.45 ],
+							"rotationOrigin": [ 0.0, 2.9, -0.05 ],
 							"faces": {
 								"north": { "texture": "#fruit", "uv": [ 0.5, 11.5, 1.5, 12.0 ] },
 								"east": { "texture": "#fruit", "uv": [ 6.0, 11.0, 7.0, 11.5 ] },
@@ -823,9 +826,9 @@
 						},
 						{
 							"name": "fruit 23",
-							"from": [ -0.7, 2.1, 2.5 ],
-							"to": [ -0.2, 2.6, 3.0 ],
-							"rotationOrigin": [ 0.0, 3.0, 0.0 ],
+							"from": [ -0.65, 2.1, 2.55 ],
+							"to": [ -0.15, 2.6, 3.05 ],
+							"rotationOrigin": [ 0.1, 3.0, 0.05 ],
 							"faces": {
 								"north": { "texture": "#fruit", "uv": [ 5.0, 13.0, 5.5, 13.5 ] },
 								"east": { "texture": "#fruit", "uv": [ 2.0, 12.0, 2.5, 12.5 ] },
@@ -862,9 +865,9 @@
 						},
 						{
 							"name": "fruit 26",
-							"from": [ 1.3, 2.1, -0.6 ],
-							"to": [ 1.8, 2.6, -0.1 ],
-							"rotationOrigin": [ 0.0, 3.0, 0.0 ],
+							"from": [ 1.3, 2.05, -0.6 ],
+							"to": [ 1.8, 2.55, -0.1 ],
+							"rotationOrigin": [ 0.0, 2.95, 0.0 ],
 							"faces": {
 								"north": { "texture": "#fruit", "uv": [ 3.5, 15.5, 4.0, 16.0 ] },
 								"east": { "texture": "#fruit", "uv": [ 0.5, 10.0, 1.0, 10.5 ] },
@@ -879,6 +882,7 @@
 					"name": "fruit 2",
 					"from": [ -1.0, -0.2, 0.0 ],
 					"to": [ -1.0, -0.2, 0.0 ],
+					"renderInEditor": false,
 					"rotationOrigin": [ 0.5, 0.0, 1.5 ],
 					"faces": {
 					},
@@ -1005,6 +1009,7 @@
 					"from": [ -0.1, 2.25, -0.1 ],
 					"to": [ 3.1, 2.35, 3.1 ],
 					"renderPass": 3,
+					"renderInEditor": false,
 					"rotationOrigin": [ 0.0, -0.05, 0.0 ],
 					"faces": {
 						"north": { "texture": "#topping", "uv": [ 0.0, 0.0, 3.0, 0.5 ] },
@@ -1018,6 +1023,7 @@
 					"name": "meatnugget 1",
 					"from": [ 0.2, 2.3, -0.1 ],
 					"to": [ 0.8, 2.7, 0.5 ],
+					"renderInEditor": false,
 					"rotationOrigin": [ 0.2, 2.3, -0.1 ],
 					"faces": {
 						"north": { "texture": "#meatnugget", "uv": [ 4.5, 5.0, 5.0, 5.25 ] },
@@ -1030,9 +1036,9 @@
 					"children": [
 						{
 							"name": "voxel26",
-							"from": [ 0.4, 0.0, 0.9 ],
-							"to": [ 0.8, 0.35, 1.3 ],
-							"rotationOrigin": [ 0.4, 0.0, 0.9 ],
+							"from": [ 0.425, 0.0, 0.9 ],
+							"to": [ 0.825, 0.35, 1.3 ],
+							"rotationOrigin": [ 0.425, 0.0, 0.9 ],
 							"faces": {
 								"north": { "texture": "#meatnugget", "uv": [ 5.0, 3.5, 5.5, 4.0 ] },
 								"east": { "texture": "#meatnugget", "uv": [ 3.5, 4.5, 4.0, 5.0 ] },
@@ -1072,9 +1078,9 @@
 						},
 						{
 							"name": "voxel23",
-							"from": [ 2.15, 0.1, 1.2 ],
-							"to": [ 2.65, 0.4, 1.7 ],
-							"rotationOrigin": [ 2.2, 0.1, 1.2 ],
+							"from": [ 2.15, 0.1, 1.25 ],
+							"to": [ 2.65, 0.4, 1.75 ],
+							"rotationOrigin": [ 2.2, 0.1, 1.25 ],
 							"rotationY": -180.0,
 							"faces": {
 								"north": { "texture": "#meatnugget", "uv": [ 3.0, 3.5, 3.5, 4.0 ] },
@@ -1089,9 +1095,10 @@
 				},
 				{
 					"name": "cheese1",
-					"from": [ 0.3, 2.3, -0.3 ],
-					"to": [ 0.8, 2.8, 0.2 ],
-					"rotationOrigin": [ 0.3, 2.3, -0.3 ],
+					"from": [ 0.275, 2.3, -0.3 ],
+					"to": [ 0.775, 2.8, 0.2 ],
+					"renderInEditor": false,
+					"rotationOrigin": [ 0.275, 2.3, -0.3 ],
 					"faces": {
 						"north": { "texture": "#cheesebase", "uv": [ 6.0, 10.0, 6.5, 10.5 ] },
 						"east": { "texture": "#cheesebase", "uv": [ 3.5, 9.5, 4.0, 10.0 ] },
@@ -1145,9 +1152,9 @@
 						},
 						{
 							"name": "Cube95",
-							"from": [ -0.2, -0.1, 1.5 ],
-							"to": [ 0.3, 0.4, 2.0 ],
-							"rotationOrigin": [ -0.2, -0.1, 1.5 ],
+							"from": [ -0.225, -0.1, 1.5 ],
+							"to": [ 0.275, 0.4, 2.0 ],
+							"rotationOrigin": [ -0.225, -0.1, 1.5 ],
 							"faces": {
 								"north": { "texture": "#cheesebase", "uv": [ 15.0, 2.5, 15.5, 3.0 ] },
 								"east": { "texture": "#cheesebase", "uv": [ 7.5, 2.0, 8.0, 2.5 ] },
@@ -1177,6 +1184,7 @@
 					"name": "cheese2",
 					"from": [ 0.0, 2.0, 0.0 ],
 					"to": [ 0.0, 2.0, 0.0 ],
+					"renderInEditor": false,
 					"rotationOrigin": [ 0.0, 2.0, 0.0 ],
 					"faces": {
 						"north": { "texture": "#cheesebase", "uv": [ 8.5, 5.0, 9.0, 5.5 ] },
@@ -1189,9 +1197,9 @@
 					"children": [
 						{
 							"name": "Cube98",
-							"from": [ 0.9, 0.15, -0.3 ],
-							"to": [ 1.4, 0.85, 0.2 ],
-							"rotationOrigin": [ 0.9, 0.15, -0.3 ],
+							"from": [ 0.9, 0.15, -0.25 ],
+							"to": [ 1.4, 0.85, 0.25 ],
+							"rotationOrigin": [ 0.9, 0.15, -0.25 ],
 							"faces": {
 								"north": { "texture": "#cheesebase", "uv": [ 11.5, 8.0, 12.0, 8.5 ] },
 								"east": { "texture": "#cheesebase", "uv": [ 5.5, 14.5, 6.0, 15.0 ] },
@@ -1569,6 +1577,7 @@
 					"name": "nuts 1",
 					"from": [ 0.0, 2.0, 0.0 ],
 					"to": [ 0.0, 2.0, 0.0 ],
+					"renderInEditor": false,
 					"rotationOrigin": [ 0.0, 2.0, 0.0 ],
 					"faces": {
 						"north": { "texture": "#acorns", "uv": [ 0.0, 0.0, 0.5, 0.5 ] },
@@ -1669,6 +1678,7 @@
 					"name": "nuts 2",
 					"from": [ 3.4, 2.0, 0.0 ],
 					"to": [ 3.4, 2.0, 0.0 ],
+					"renderInEditor": false,
 					"rotationOrigin": [ 3.4, 2.0, 0.0 ],
 					"rotationY": -90.0,
 					"faces": {
@@ -1853,9 +1863,9 @@
 						},
 						{
 							"name": "voxel19",
-							"from": [ 0.8, -0.05, -0.9 ],
-							"to": [ 1.8, 0.45, 0.1 ],
-							"rotationOrigin": [ 0.8, -0.05, -0.9 ],
+							"from": [ 0.8, -0.025, -0.9 ],
+							"to": [ 1.8, 0.475, 0.1 ],
+							"rotationOrigin": [ 0.8, -0.025, -0.9 ],
 							"faces": {
 								"north": { "texture": "#vegetable", "uv": [ 12.5, 6.0, 13.5, 6.5 ] },
 								"east": { "texture": "#vegetable", "uv": [ 14.0, 2.0, 15.0, 2.5 ] },
@@ -1925,9 +1935,9 @@
 						},
 						{
 							"name": "voxel9",
-							"from": [ 1.25, 0.125, 0.5 ],
-							"to": [ 1.75, 0.625, 1.0 ],
-							"rotationOrigin": [ 1.25, 0.125, 0.5 ],
+							"from": [ 1.25, 0.125, 0.475 ],
+							"to": [ 1.75, 0.625, 0.975 ],
+							"rotationOrigin": [ 1.25, 0.125, 0.475 ],
 							"faces": {
 								"north": { "texture": "#vegetable", "uv": [ 11.5, 5.0, 12.0, 5.5 ] },
 								"east": { "texture": "#vegetable", "uv": [ 9.0, 3.5, 9.5, 4.0 ] },
@@ -1953,9 +1963,9 @@
 						},
 						{
 							"name": "voxel21",
-							"from": [ 1.125, 0.125, 0.5 ],
-							"to": [ 2.125, 0.625, 1.5 ],
-							"rotationOrigin": [ 1.125, 0.125, 0.5 ],
+							"from": [ 1.125, 0.075, 0.5 ],
+							"to": [ 2.125, 0.575, 1.5 ],
+							"rotationOrigin": [ 1.125, 0.075, 0.5 ],
 							"faces": {
 								"north": { "texture": "#vegetable", "uv": [ 14.5, 0.5, 15.5, 1.0 ] },
 								"east": { "texture": "#vegetable", "uv": [ 13.5, 1.5, 14.5, 2.0 ] },
@@ -1983,9 +1993,9 @@
 					"children": [
 						{
 							"name": "voxel10",
-							"from": [ 0.7, 0.05, 1.6 ],
-							"to": [ 1.2, 0.55, 2.1 ],
-							"rotationOrigin": [ 0.7, 0.05, 1.6 ],
+							"from": [ 0.75, 0.025, 1.6 ],
+							"to": [ 1.25, 0.525, 2.1 ],
+							"rotationOrigin": [ 0.75, 0.025, 1.6 ],
 							"faces": {
 								"north": { "texture": "#soy", "uv": [ 1.5, 1.0, 2.0, 1.5 ] },
 								"east": { "texture": "#soy", "uv": [ 2.0, 5.0, 2.5, 5.5 ] },
@@ -2039,9 +2049,9 @@
 						},
 						{
 							"name": "voxel22",
-							"from": [ 0.3, -0.025, -0.3 ],
-							"to": [ 1.3, 0.475, 0.7 ],
-							"rotationOrigin": [ 0.3, -0.025, -0.3 ],
+							"from": [ 0.3, -0.025, -0.35 ],
+							"to": [ 1.3, 0.475, 0.65 ],
+							"rotationOrigin": [ 0.3, -0.025, -0.35 ],
 							"faces": {
 								"north": { "texture": "#soy", "uv": [ 2.0, 7.0, 3.0, 7.5 ] },
 								"east": { "texture": "#soy", "uv": [ 2.0, 1.0, 3.0, 1.5 ] },
@@ -2125,9 +2135,9 @@
 						},
 						{
 							"name": "voxel17",
-							"from": [ 1.2, -0.175, -0.55 ],
-							"to": [ 1.7, 0.325, -0.05 ],
-							"rotationOrigin": [ 1.2, -0.175, -0.55 ],
+							"from": [ 1.2, -0.02, -0.55 ],
+							"to": [ 1.7, 0.48, -0.05 ],
+							"rotationOrigin": [ 1.2, -0.025, -0.55 ],
 							"faces": {
 								"north": { "texture": "#soy", "uv": [ 2.0, 6.0, 2.5, 6.5 ] },
 								"east": { "texture": "#soy", "uv": [ 2.5, 4.5, 3.0, 5.0 ] },
