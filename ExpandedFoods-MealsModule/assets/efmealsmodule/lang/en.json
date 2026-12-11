@@ -2248,6 +2248,7 @@
     "game:meal-adds-meatysalad-topped-fresh-fried": ", topped with {0}, fresh {1}, and crispy {2}",
 
     "game:meal-ingredient-meatysalad-primary-generic-vegetable": "vegetable",
+    "game:meal-ingredient-meatysalad-primary-generic-salad": "mixed",
     "game:meal-ingredient-meatysalad-insturmental-generic-meat": "meat",
     "game:meal-ingredient-meatysalad-insturmental-generic-cheese": "cheese",
     "game:meal-ingredient-meatysalad-insturmental-generic-nuts": "nuts",
