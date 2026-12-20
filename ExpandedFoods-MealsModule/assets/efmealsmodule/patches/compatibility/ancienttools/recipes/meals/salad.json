@@ -37,7 +37,7 @@
   },
   {
       "op": "addeach",
-      "path": "/ingredients/17/validStacks/-",
+      "path": "/ingredients/15/validStacks/-",
       "value": [
           { "type": "item", "code": "expandedfoods:breadedvegetable-birch-*-partbaked",  "shapeElement": "bowl/vegetable 3/*", "textureMapping": ["vegetable", "breading-birch-partbaked"]},
           { "type": "item", "code": "expandedfoods:breadedvegetable-birch-*-cooked",  "shapeElement": "bowl/vegetable 3/*", "textureMapping": ["vegetable", "breading-birch"]},

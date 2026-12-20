@@ -64,7 +64,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/17/validStacks/-",
+    "path": "/ingredients/16/validStacks/-",
     "value": { "type": "item", "code": "expandedfoods:acornportion",  "shapeElement": "bowl/nuts 1/*", "textureMapping": ["acorns", "acorns"]}, 
     "file": "recipes/mixing/pastacold.json",
     "side": "server",
@@ -72,7 +72,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/18/validStacks/-",
+    "path": "/ingredients/17/validStacks/-",
     "value": { "type": "item", "code": "expandedfoods:acornportion",  "shapeElement": "bowl/nuts 2/*", "textureMapping": ["acorns", "acorns"]},
     "file": "recipes/mixing/pastacold.json",
     "side": "server",

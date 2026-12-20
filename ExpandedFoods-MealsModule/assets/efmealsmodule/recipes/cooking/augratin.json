@@ -437,13 +437,6 @@
             "minQuantity": 0,
             "maxQuantity": 1,
             "typeName": "pastaextra"
-        },
-		{
-			"code": "salt", 
-			"validStacks": [ { "type": "item", "code": "game:salt"}],
-			"minQuantity": 0,
-			"maxQuantity": 1,
-            "typeName": "salt"
-		}
+        }
 	]
 }

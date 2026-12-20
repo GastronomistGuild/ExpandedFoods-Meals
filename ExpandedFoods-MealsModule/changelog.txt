@@ -1,7 +1,7 @@
 ﻿~1.0.0-dev.11
 - Recipes trimmed down, wildcards used more
 - Seasoning system added! Topping and salt ingredient slots removed - DONE!!!
-- Compatibility patches updated to reflect new ingredient slots (again)
+- Compatibility patches updated to reflect new ingredient slots (again) - DONE!!!
 
 
 ~1.0.0-dev.10

@@ -825,19 +825,6 @@
             "typeName": "cheese"
 		},
 		{
-			"code": "breadcrumbs-extra", 
-			"validStacks": [ 
-				{ "type": "item", "code": "expandedfoods:breadcrumbs-*"},
-				{ "type": "item", "code": "game:grain-flax"},
-				{ "type": "item", "code": "game:grain-rice"},
-				{ "type": "item", "code": "game:grain-sunflower"},
-                { "type": "item", "code": "expandedfoods:roastedgrain-*"}
-            ],
-			"minQuantity": 0,
-			"maxQuantity": 1,
-            "typeName": "breadcrumbs"
-		},
-		{
 			"code": "friedfood-extra", 
 			"validStacks": [
                 { "type": "item", "code": "expandedfoods:breadedmeatnugget-flax-bushmeat-syruppartbaked",  "shapeElement": "bowl/red meat/*", "textureMapping": ["meat", "breading-flax-syrup"]  },
@@ -1160,13 +1147,6 @@
       		"minQuantity": 0,
       		"maxQuantity": 1,
             "typeName": "nuts"
-    	},
-		{
-			"code": "salt", 
-			"validStacks": [ { "type": "item", "code": "game:salt"}],
-			"minQuantity": 0,
-			"maxQuantity": 1,
-            "typeName": "salt"
-		}
+    	}
 	]
 }
