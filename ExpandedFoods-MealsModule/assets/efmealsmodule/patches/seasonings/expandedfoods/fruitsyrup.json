@@ -1,0 +1,11 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/attributes/seasoningProps",
+    "value": {
+      "recipeCodes": [ "compote","meatysalad","yogurtmeal" ]
+    },
+    "side": "server",
+    "file": "expandedfoods:itemtypes/liquid/fruitsyrup.json"
+  }
+]

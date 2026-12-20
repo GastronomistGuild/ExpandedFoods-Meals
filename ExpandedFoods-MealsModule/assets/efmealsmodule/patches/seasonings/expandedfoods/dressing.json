@@ -1,0 +1,15 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/attributes/seasoningProps",
+    "value": {
+      "recipeCodes": [ "meatysalad","pastacold" ],
+      "sound": "game:sounds/effect/squish1.ogg",
+      "isLiquid": true,
+      "portionSizeLitres": 0.1,
+      "shapeLoc": "expandedfoods:item/seasoning/topping-liquid"
+    },
+    "side": "server",
+    "file": "expandedfoods:itemtypes/liquid/dressing.json"
+  }
+]

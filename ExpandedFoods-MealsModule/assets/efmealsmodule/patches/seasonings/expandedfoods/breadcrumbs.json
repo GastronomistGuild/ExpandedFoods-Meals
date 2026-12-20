@@ -1,0 +1,11 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/attributes/seasoningProps",
+    "value": {
+      "recipeCodes": [ "augratin","meatysalad" ]
+    },
+    "side": "server",
+    "file": "expandedfoods:itemtypes/food/breadcrumbs.json"
+  }
+]

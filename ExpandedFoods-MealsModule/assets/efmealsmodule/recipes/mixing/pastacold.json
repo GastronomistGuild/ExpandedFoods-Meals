@@ -959,26 +959,6 @@
 			"maxQuantity": 1,
             "typeName": "friedfood"
 		},
-		{
-			"code": "topping-sauce", 
-			"validStacks": [
-				{ "type": "item", "code": "expandedfoods:fishsauce",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "fishsauce"] }, 
-				{ "type": "item", "code": "expandedfoods:soysauce",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "fishsauce"] }, 
-				{ "type": "item", "code": "expandedfoods:foodoilportion-*",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "foodoil"] }, 
-				{ "type": "item", "code": "expandedfoods:lard",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "lard"] },
-                { "type": "item", "code": "expandedfoods:peanutliquid-sauce",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "peanutsauce"] },
-                { "type": "item", "code": "game:cottagecheeseportion",  "shapeElement": "bowl/cheese1/*", "textureMapping": ["cheesebase", "cottagecheesemelt"]  },
-                { "type": "item", "code": "expandedfoods:dressing-basic",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "basicdressing"] },
-                { "type": "item", "code": "expandedfoods:dressing-salad",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "saladdressing"] },
-                { "type": "item", "code": "expandedfoods:dressing-savory",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "savorydressing"] },
-                { "type": "item", "code": "expandedfoods:dressing-sweet",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "sweetdressing"] },
-				{ "type": "item", "code": "expandedfoods:dressing-deluxe",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "deluxedressing"] }
-			],
-			"minQuantity": 0,
-			"maxQuantity": 1,
-			"portionSizeLitres": 0.1,
-            "typeName": "topping"
-		},
   		{
             "code": "nuts-extra1",
             "validStacks": [

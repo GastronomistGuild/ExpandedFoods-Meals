@@ -1,0 +1,20 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/attributes/seasoningPropsByType/@*-(pinkapple|redapple|yellowapple)",
+    "value": {
+      "recipeCodes": ["compote","meatysalad","yogurtmeal" ]
+    },
+    "side": "server",
+    "file": "expandedfoods:itemtypes/food/dryfruit.json"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/seasoningPropsByType/*",
+    "value": {
+      "recipeCodes": ["compote","meatysalad","yogurtmeal" ]
+    },
+    "side": "server",
+    "file": "expandedfoods:itemtypes/food/dryfruit.json"
+  }
+]

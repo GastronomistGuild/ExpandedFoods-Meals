@@ -1,0 +1,20 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/attributes/seasoningProps",
+    "value": {
+      "recipeCodes": [ "augratin","compote","pastahot","riceandbeans","pastacold","meatysalad","yogurtmeal" ],
+      "nutritionPropertiesByRecipeCode": {
+        "augratin": { "health": 0.5, "foodcategory": "Dairy" },
+        "compote": { "health": 0.5, "foodcategory": "Fruit" },
+        "pastahot": { "health": 0.5, "foodcategory": "Grain" },
+        "riceandbeans": { "health": 0.5, "foodcategory": "Grain" },
+        "pastacold": { "health": 0.5, "foodcategory": "Grain" },
+        "meatysalad": { "health": 0.5, "foodcategory": "Vegetable" },
+        "yogurtmeal": { "health": 0.5, "foodcategory": "Fruit" }
+      }
+    },
+    "side": "server",
+    "file": "game:itemtypes/resource/crushed/salt.json"
+  }
+]

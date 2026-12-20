@@ -1,0 +1,11 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/attributes/seasoningPropsByType/@*-(cooked|kernels)",
+    "value": {
+      "recipeCodes": [ "augratin","compote","pastahot","riceandbeans","pastacold","meatysalad","yogurtmeal" ]
+    },
+    "side": "server",
+    "file": "expandedfoods:itemtypes/food/peanut.json"
+  }
+]

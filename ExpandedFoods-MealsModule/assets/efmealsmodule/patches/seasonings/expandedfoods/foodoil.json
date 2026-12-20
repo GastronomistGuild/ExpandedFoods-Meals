@@ -1,0 +1,11 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/attributes/seasoningProps",
+    "value": {
+      "recipeCodes": [ "augratin","pastahot","riceandbeans","pastacold","meatysalad"]
+    },
+    "side": "server",
+    "file": "expandedfoods:itemtypes/liquid/foodoil.json"
+  }
+]

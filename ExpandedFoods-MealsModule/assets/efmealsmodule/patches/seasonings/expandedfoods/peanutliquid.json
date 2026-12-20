@@ -1,0 +1,11 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/attributes/seasoningPropsByType/*-sauce",
+    "value": {
+      "recipeCodes": [ "pastahot","pastacold","meatysalad"]
+    },
+    "side": "server",
+    "file": "expandedfoods:itemtypes/liquid/peanutliquid.json"
+  }
+]

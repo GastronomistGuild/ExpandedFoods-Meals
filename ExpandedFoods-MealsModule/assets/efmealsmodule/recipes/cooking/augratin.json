@@ -406,20 +406,6 @@
 			"maxQuantity": 1,
             "typeName": "breadcrumbs"
 		},
-		{
-			"code": "topping-sauce", 
-			"validStacks": [
-				{ "type": "item", "code": "expandedfoods:fishsauce",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "fishsauce"] }, 
-				{ "type": "item", "code": "expandedfoods:soysauce",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "fishsauce"] }, 
-				{ "type": "item", "code": "expandedfoods:foodoilportion-*",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "foodoil"] }, 
-				{ "type": "item", "code": "expandedfoods:lard",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "lard"] }, 
-				{ "type": "item", "code": "game:cottagecheeseportion",  "shapeElement": "bowl/cheese" }
-			],
-			"minQuantity": 0,
-			"maxQuantity": 1,
-			"portionSizeLitres": 0.1,
-            "typeName": "topping"
-		},
   		{
       		"code": "nuts-extra1",
       		"validStacks": [

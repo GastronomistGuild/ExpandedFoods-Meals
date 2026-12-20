@@ -1,0 +1,20 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/attributes/seasoningPropsByType/@*-(pinkapple|redapple|yellowapple|blackcurrant|redcurrant|whitecurrant|peach|pear|orange|breadfruit|lychee|pomegranate)",
+    "value": {
+      "recipeCodes": ["compote","meatysalad","yogurtmeal" ]
+    },
+    "side": "server",
+    "file": "game:itemtypes/food/fruit.json"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/seasoningPropsByType/*",
+    "value": {
+      "recipeCodes": ["compote","meatysalad","yogurtmeal" ]
+    },
+    "side": "server",
+    "file": "game:itemtypes/food/fruit.json"
+  }
+]
